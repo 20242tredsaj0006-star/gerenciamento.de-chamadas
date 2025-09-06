@@ -1,0 +1,11 @@
+[05-09-2025 19:10:15] Fila criada com sucesso.
+[05-09-2025 19:10:15] Pilha criada com sucesso.
+[05-09-2025 19:16:59] Chamado ID 1 enfileirado.
+[05-09-2025 19:17:47] Chamado ID 2 enfileirado.
+[05-09-2025 19:24:48] Memoria da fila liberada com sucesso.
+[05-09-2025 19:24:48] Memoria da pilha liberada com sucesso.
+[05-09-2025 19:24:48] Sistema finalizado. Memoria liberada.
+[06-09-2025 17:12:06] Fila criada com sucesso.
+[06-09-2025 17:12:06] Pilha criada com sucesso.
+[06-09-2025 17:12:30] Chamado ID 1 enfileirado.
+[06-09-2025 17:19:30] Chamado ID 1 empilhado (finalizado).
